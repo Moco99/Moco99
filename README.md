@@ -34,5 +34,12 @@
   <img src="imgs/aws-sbg-surge-badge.png" alt="AWS Student Builder Group Surge" height="130">
 </p>
 
+<br>
+
+<p>
+  <img src="imgs/aws-microcredential-mlops.png" alt="AWS Microcredential MLOps" height="130">&nbsp;&nbsp;&nbsp;
+  <img src="imgs/aws-microcredential-agentic-ai.png" alt="AWS Microcredential Agentic AI" height="130">
+</p>
+
 ## Contactame!
 - [Mis links](https://beacons.ai/moco99dev)
