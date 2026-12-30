@@ -120,13 +120,17 @@ half("openrelay.svg", "OpenRelay", "#5B3DF5",
      "@keyframes q{0%{transform:none}60%,100%{transform:translateX(90px)}}.q{animation:q 1.8s ease-in-out infinite}"
      "@keyframes n{0%,30%,100%{fill:#35208F}12%{fill:#7E63FF}}.n{animation:n 3.6s infinite}")
 
-steps = ["Descarga", "Conversión a GGUF", "imatrix", "Cuantización", "Servidor llama.cpp"]
+# La activación (blanca) pierde su componente en la dirección de rechazo (roja)
 half("evil-twin.svg", "evil-twin", "#D7DCE2",
-     R(24, 24, 372, 202, "#0B0E12", 12) + "".join(f'<circle cx="{44 + i * 18}" cy="44" r="5" fill="#4A535F"/>' for i in range(3))
-     + T(380, 49, "Qwen4-35B-A3B", 14, MUT, "m", "r")
-     + "".join(f'<g class="s{i}">' + T(44, 84 + i * 30, "✓", 17, "#3DDC84", "b") + T(70, 84 + i * 30, s, 18, FG, "m") + "</g>" for i, s in enumerate(steps)),
-     ["Scripts para cuantizar y correr un LLM", "de 35B en una GPU de 16 GB."],
-     "".join(f"@keyframes s{i}{{0%,{4 + i * 12}%{{opacity:.35}}{8 + i * 12}%,95%{{opacity:1}}100%{{opacity:.35}}}}.s{i}{{animation:s{i} 8s infinite}}" for i in range(5)))
+     R(24, 24, 372, 202, "#0B0E12", 12) + T(380, 50, "Qwen4-35B-A3B", 14, MUT, "m", "r")
+     + '<path d="M80 190H376" stroke="#4A535F" stroke-width="2" stroke-dasharray="5 6"/>'
+     + '<g class="x"><path d="M80 190V66" stroke="#FF5C5C" stroke-width="5"/><path d="M80 46l-11 22h22z" fill="#FF5C5C"/>' + T(102, 84, "Dirección de rechazo", 17, "#FF8A8A", "m") + "</g>"
+     + '<path class="l" d="M80 190L290 120" stroke="#fff" stroke-width="5" vector-effect="non-scaling-stroke"/><circle class="k" cx="290" cy="120" r="9" fill="#fff"/>'
+     + '<path class="o" d="M80 190H290" stroke="#fff" stroke-width="5"/><circle cx="80" cy="190" r="6" fill="#fff"/>' + T(376, 214, "Dirección anulada", 15, "#3DDC84", "m", "r", "o"),
+     ["Calculé la dirección de rechazo de", "Qwen4 y la anulé. Local con llama.cpp."],
+     "@keyframes x{0%,30%{opacity:1}50%,92%{opacity:.35}100%{opacity:1}}@keyframes l{0%,30%{transform:none}50%,92%{transform:scaleY(0)}100%{transform:none}}"
+     "@keyframes k{0%,30%{transform:none}50%,92%{transform:translateY(70px)}100%{transform:none}}@keyframes o{0%,45%{opacity:0}52%,92%{opacity:1}100%{opacity:0}}"
+     ".x{animation:x 7s ease-in-out infinite}.l{transform-origin:80px 190px;animation:l 7s ease-in-out infinite}.k{animation:k 7s ease-in-out infinite}.o{animation:o 7s infinite}")
 
 wave = "M-420 0" + "q52.5 -22 105 0t105 0" * 5 + "V80H-420Z"
 half("deriva.svg", "Deriva", "#FFC53D",

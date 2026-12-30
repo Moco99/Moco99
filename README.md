@@ -11,7 +11,7 @@
   <a href="https://github.com/Moco99/OpenRelay"><img src="assets/openrelay.svg" alt="OpenRelay: CLI que coordina agentes de código" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Moco99/evil-twin"><img src="assets/evil-twin.svg" alt="evil-twin: Qwen4-35B-A3B en local, scripts de cuantización con llama.cpp" width="49%"></a>
+  <a href="https://github.com/Moco99/evil-twin"><img src="assets/evil-twin.svg" alt="evil-twin: dirección de rechazo de Qwen4 calculada y anulada, en local con llama.cpp" width="49%"></a>
   <a href="https://github.com/Moco99/Deriva"><img src="assets/deriva.svg" alt="Deriva: red de apoyo entre estudiantes del ITVER" width="49%"></a>
 </p>
 
@@ -21,13 +21,6 @@
 <a href="https://github.com/Moco99/alura-challenge"><img src="assets/row-pegasus.svg" alt="Pegasus Agente: agente RAG con LangChain, FAISS y Gemini" width="100%"></a>
 <a href="https://github.com/Moco99/claude-usage-bars"><img src="assets/row-usage-bars.svg" alt="claude-usage-bars: barras de uso y contexto en la terminal" width="100%"></a>
 <a href="https://github.com/Moco99/claude-sounds"><img src="assets/row-sounds.svg" alt="claude-sounds: notificaciones de sonido para Claude Code" width="100%"></a>
-
-## Tech stack
-
-- **Lenguajes:** Python, JavaScript, TypeScript, Java
-- **IA/ML:** PyTorch, TensorFlow, Hugging Face, LangChain, LangGraph
-- **Web y backend:** FastAPI, NestJS, Spring Boot, Next.js, Vite
-- **Cloud:** AWS, OCI, Docker
 
 ## Certificaciones y badges
 
@@ -41,15 +34,22 @@
 <br>
 
 <p>
+  <img src="imgs/aws-microcredential-mlops.png" alt="AWS Microcredential MLOps" height="130">&nbsp;&nbsp;&nbsp;
+  <img src="imgs/aws-microcredential-agentic-ai.png" alt="AWS Microcredential Agentic AI" height="130">
+</p>
+
+<br>
+
+<p>
   <img src="imgs/aws-sbg-leader-badge.png" alt="AWS Student Builder Group Leader" height="130">&nbsp;&nbsp;&nbsp;
   <img src="imgs/aws-sbg-spark-badge.png" alt="AWS Student Builder Group Spark" height="130">&nbsp;&nbsp;&nbsp;
   <img src="imgs/aws-sbg-ignite-badge.png" alt="AWS Student Builder Group Ignite" height="130">&nbsp;&nbsp;&nbsp;
   <img src="imgs/aws-sbg-surge-badge.png" alt="AWS Student Builder Group Surge" height="130">
 </p>
 
-<br>
+## Tech stack
 
-<p>
-  <img src="imgs/aws-microcredential-mlops.png" alt="AWS Microcredential MLOps" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/aws-microcredential-agentic-ai.png" alt="AWS Microcredential Agentic AI" height="130">
-</p>
+- **Lenguajes:** Python, JavaScript, TypeScript, Java
+- **IA/ML:** PyTorch, TensorFlow, Hugging Face, LangChain, LangGraph
+- **Web y backend:** FastAPI, NestJS, Spring Boot, Next.js, Vite
+- **Cloud:** AWS, OCI, Docker
