@@ -25,26 +25,22 @@
 ## Certificaciones y badges
 
 <p>
-  <img src="imgs/aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/aws-certified-ai-practitioner.png" alt="AWS Certified AI Practitioner" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/OCI26AICFA.png" alt="Oracle AI Foundations Associate" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/badge-rag-agente-ia.png" alt="RAG Agente IA - Oracle Next Education" height="130">
+  <img src="assets/badges/aws-certified-cloud-practitioner.svg" alt="AWS Certified Cloud Practitioner" width="17%">
+  <img src="assets/badges/aws-certified-ai-practitioner.svg" alt="AWS Certified AI Practitioner" width="17%">
+  <img src="assets/badges/OCI26AICFA.svg" alt="Oracle AI Foundations Associate" width="17%">
+  <img src="assets/badges/badge-rag-agente-ia.svg" alt="RAG Agente IA - Oracle Next Education" width="17%">
 </p>
 
-<br>
-
 <p>
-  <img src="imgs/aws-microcredential-mlops.png" alt="AWS Microcredential MLOps" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/aws-microcredential-agentic-ai.png" alt="AWS Microcredential Agentic AI" height="130">
+  <img src="assets/badges/aws-microcredential-mlops.svg" alt="AWS Microcredential MLOps" width="17%">
+  <img src="assets/badges/aws-microcredential-agentic-ai.svg" alt="AWS Microcredential Agentic AI" width="17%">
 </p>
 
-<br>
-
 <p>
-  <img src="imgs/aws-sbg-leader-badge.png" alt="AWS Student Builder Group Leader" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/aws-sbg-spark-badge.png" alt="AWS Student Builder Group Spark" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/aws-sbg-ignite-badge.png" alt="AWS Student Builder Group Ignite" height="130">&nbsp;&nbsp;&nbsp;
-  <img src="imgs/aws-sbg-surge-badge.png" alt="AWS Student Builder Group Surge" height="130">
+  <img src="assets/badges/aws-sbg-leader-badge.svg" alt="AWS Student Builder Group Leader" width="17%">
+  <img src="assets/badges/aws-sbg-spark-badge.svg" alt="AWS Student Builder Group Spark" width="17%">
+  <img src="assets/badges/aws-sbg-ignite-badge.svg" alt="AWS Student Builder Group Ignite" width="17%">
+  <img src="assets/badges/aws-sbg-surge-badge.svg" alt="AWS Student Builder Group Surge" width="17%">
 </p>
 
 ## Tech stack
