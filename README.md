@@ -45,7 +45,39 @@
 
 ## Tech stack
 
-- **Lenguajes:** Python, JavaScript, TypeScript, Java
-- **IA/ML:** PyTorch, TensorFlow, Hugging Face, LangChain, LangGraph
-- **Web y backend:** FastAPI, NestJS, Spring Boot, Next.js, Vite
-- **Cloud:** AWS, OCI, Docker
+**Lenguajes**
+
+<p>
+  <img src="assets/stack/python.svg" alt="Python" width="82">
+  <img src="assets/stack/javascript.svg" alt="JavaScript" width="82">
+  <img src="assets/stack/typescript.svg" alt="TypeScript" width="82">
+  <img src="assets/stack/java.svg" alt="Java" width="82">
+</p>
+
+**IA/ML**
+
+<p>
+  <img src="assets/stack/pytorch.svg" alt="PyTorch" width="82">
+  <img src="assets/stack/tensorflow.svg" alt="TensorFlow" width="82">
+  <img src="assets/stack/huggingface.svg" alt="Hugging Face" width="82">
+  <img src="assets/stack/langchain.svg" alt="LangChain" width="82">
+  <img src="assets/stack/langgraph.svg" alt="LangGraph" width="82">
+</p>
+
+**Web y backend**
+
+<p>
+  <img src="assets/stack/fastapi.svg" alt="FastAPI" width="82">
+  <img src="assets/stack/nestjs.svg" alt="NestJS" width="82">
+  <img src="assets/stack/spring.svg" alt="Spring Boot" width="82">
+  <img src="assets/stack/nextdotjs.svg" alt="Next.js" width="82">
+  <img src="assets/stack/vitejs.svg" alt="Vite" width="82">
+</p>
+
+**Cloud**
+
+<p>
+  <img src="assets/stack/amazonwebservices.svg" alt="AWS" width="82">
+  <img src="assets/stack/oracle.svg" alt="OCI" width="82">
+  <img src="assets/stack/docker.svg" alt="Docker" width="82">
+</p>
